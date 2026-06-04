@@ -33,7 +33,7 @@ app.post("/api/chat", async (req, res) => {
     const bodyToSend = { ...req.body };
     delete bodyToSend.api_key;
 
-    const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+    const response = await fetch("https://api.cerebras.ai/v1/chat/completions", {
         method: "POST",
         headers: {
             "Content-Type": "application/json",
